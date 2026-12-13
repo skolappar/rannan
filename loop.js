@@ -53,7 +53,7 @@ function draw() {
   const L = LEVELS[level];
   drawPot();
   drawPlant();
-  drawKotten(L.pot + 96, SAND + 2, celebrate > 0 || fill >= L.need ? 'happy' : 'calm', 0.95);
+  drawKotten(L.pot + 82, SAND + 2, celebrate > 0 || fill >= L.need ? 'happy' : 'calm', 0.6); // small Kotten for years 4–6
   drawPuddles();
   drawDrops();
   drawParts();
